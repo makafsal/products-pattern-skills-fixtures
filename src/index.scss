@@ -1,0 +1,29 @@
+// Vite does not resolve Carbon's default `~@ibm/plex` font path.
+@use '@carbon/react/scss/config' with (
+  $font-path: '@ibm/plex'
+);
+
+// Feature flags must be configured before any Carbon module is loaded.
+@use '@carbon/react/scss/feature-flags' with (
+  $feature-flags: (
+    'enable-css-custom-properties': true,
+    'enable-css-grid': true,
+    'enable-v11-release': true,
+  )
+);
+
+// Carbon core styles
+@use '@carbon/react';
+
+// IBM Products styles with the default `c4p` prefix made explicit.
+@use '@carbon/ibm-products/scss/index' with (
+  $pkg-prefix: 'c4p'
+);
+
+body {
+  margin: 0;
+}
+
+.fixture-page {
+  padding: 2rem;
+}
