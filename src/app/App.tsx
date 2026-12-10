@@ -8,22 +8,22 @@ import {
   SideNavLink,
   Theme,
 } from '@carbon/react';
-import CreateModalPage from './CreateModalPage';
-import TopicTearsheet from './TopicTearsheet';
-import CreateFullPagePage from './CreateFullPagePage';
-import CreateSidePanelPage from './CreateSidePanelPage';
-import CreateTearsheetNarrowPage from './CreateTearsheetNarrowPage';
-import AboutModalPage from './AboutModalPage';
-import ApiKeyPage from './ApiKeyPage';
-import ExportModalPage from './ExportModalPage';
-import ImportModalPage from './ImportModalPage';
-import RemoveModalPage from './RemoveModalPage';
-import EmptyStatesPage from './EmptyStatesPage';
-import AddSelectPage from './AddSelectPage';
-import EditTearsheetPage from './EditTearsheetPage';
-import DatagridPage from './DatagridPage';
-import TearsheetOnlyPage from './TearsheetOnlyPage';
-import Mixed from './shared/Mixed';
+import CreateModalPage from '../pages/CreateModalPage';
+import TopicTearsheet from '../pages/TopicTearsheet';
+import CreateFullPagePage from '../pages/CreateFullPagePage';
+import CreateSidePanelPage from '../pages/CreateSidePanelPage';
+import CreateTearsheetNarrowPage from '../pages/CreateTearsheetNarrowPage';
+import AboutModalPage from '../pages/AboutModalPage';
+import ApiKeyPage from '../pages/ApiKeyPage';
+import ExportModalPage from '../pages/ExportModalPage';
+import ImportModalPage from '../pages/ImportModalPage';
+import RemoveModalPage from '../pages/RemoveModalPage';
+import EmptyStatesPage from '../pages/EmptyStatesPage';
+import AddSelectPage from '../pages/AddSelectPage';
+import EditTearsheetPage from '../pages/EditTearsheetPage';
+import DatagridPage from '../pages/DatagridPage';
+import TearsheetOnlyPage from '../pages/TearsheetOnlyPage';
+import Mixed from '../pages/Mixed';
 
 const pages: { id: string; label: string; Component: ComponentType }[] = [
   { id: 'create-modal', label: 'CreateModal', Component: CreateModalPage },
